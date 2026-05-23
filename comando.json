@@ -1,0 +1,8 @@
+{
+    "abre": {
+        "calculadora": "calc.exe",
+        "bloc de notas": "notepad.exe",
+        "paint": "mspaint.exe",
+        "word": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE"
+    }
+}
